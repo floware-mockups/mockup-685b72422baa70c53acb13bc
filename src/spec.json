@@ -139,6 +139,13 @@
           "Norma inventata 09/2024",
           "Bozza",
           "Schema base"
+        ],
+        [
+          "Regolamento per l’iter di rilascio dei certificati",
+          "Servizi demografici",
+          "Legge 14/2026",
+          "Bozza",
+          "Traccia esemplificativa"
         ]
       ],
       "form": [
@@ -322,5 +329,15 @@
   "theme": {
     "palette": "bordeaux-oro",
     "fonts": "classico"
-  }
+  },
+  "custom": [
+    {
+      "name": "TracciaCertificati",
+      "title": "Traccia dimostrativa per il rilascio dei certificati",
+      "description": "Apre dalla cella richiesta una finestra consultabile con uno schema non ufficiale.",
+      "role": "cell",
+      "pageId": "nuova-proposta",
+      "column": "Modello di esempio"
+    }
+  ]
 }
