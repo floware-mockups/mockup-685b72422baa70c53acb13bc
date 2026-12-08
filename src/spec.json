@@ -1,0 +1,326 @@
+{
+  "title": "Gestione dei regolamenti comunali",
+  "description": "Prototipo per proporre nuovi regolamenti, seguirne l’approvazione consiliare, registrare modifiche e attualizzare testi già esistenti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "panoramica-regolamenti",
+      "title": "Panoramica regolamenti",
+      "description": "Quadro dei regolamenti presenti, del loro stato di aggiornamento e delle proposte in corso.",
+      "metrics": [
+        {
+          "label": "Regolamenti vigenti",
+          "value": "24"
+        },
+        {
+          "label": "Proposte in esame",
+          "value": "6"
+        },
+        {
+          "label": "Da attualizzare",
+          "value": "5"
+        },
+        {
+          "label": "Approvati quest’anno",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Ambito",
+        "Stato",
+        "Ultimo aggiornamento"
+      ],
+      "rows": [
+        [
+          "Uso degli spazi civici",
+          "Patrimonio",
+          "Vigente",
+          "12/02/2025"
+        ],
+        [
+          "Occupazione temporanea del suolo",
+          "Attività locali",
+          "Proposta in esame",
+          "04/03/2025"
+        ],
+        [
+          "Gestione delle sale di quartiere",
+          "Patrimonio",
+          "Da attualizzare",
+          "18/09/2018"
+        ],
+        [
+          "Concessione di contributi culturali",
+          "Cultura",
+          "Vigente",
+          "21/11/2024"
+        ],
+        [
+          "Mercati e aree espositive",
+          "Attività locali",
+          "In revisione",
+          "09/01/2025"
+        ],
+        [
+          "Servizi di consultazione civica",
+          "Partecipazione",
+          "Vigente",
+          "16/06/2023"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Ambito",
+        "Stato",
+        "Ultimo aggiornamento"
+      ]
+    },
+    {
+      "id": "nuova-proposta",
+      "title": "Nuova proposta",
+      "description": "Avvia la redazione di un regolamento indicando la legge di riferimento e, facoltativamente, un modello di esempio.",
+      "metrics": [
+        {
+          "label": "Bozze aperte",
+          "value": "4"
+        },
+        {
+          "label": "In attesa di revisione",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Ambito",
+        "Legge di riferimento",
+        "Stato",
+        "Modello di esempio"
+      ],
+      "rows": [
+        [
+          "Uso condiviso degli spazi verdi",
+          "Ambiente",
+          "Norma inventata 12/2022",
+          "Bozza",
+          "Non allegato"
+        ],
+        [
+          "Concessione di sale civiche",
+          "Patrimonio",
+          "Norma inventata 08/2021",
+          "In revisione",
+          "Schema base"
+        ],
+        [
+          "Iniziative culturali di quartiere",
+          "Cultura",
+          "Norma inventata 03/2020",
+          "Bozza",
+          "Non allegato"
+        ],
+        [
+          "Occupazione temporanea di aree pubbliche",
+          "Attività locali",
+          "Norma inventata 17/2023",
+          "In revisione",
+          "Traccia esemplificativa"
+        ],
+        [
+          "Consultazioni civiche locali",
+          "Partecipazione",
+          "Norma inventata 05/2019",
+          "Bozza",
+          "Non allegato"
+        ],
+        [
+          "Gestione dei mercati stagionali",
+          "Attività locali",
+          "Norma inventata 09/2024",
+          "Bozza",
+          "Schema base"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Ambito",
+        "Legge di riferimento",
+        "Stato",
+        "Modello di esempio"
+      ]
+    },
+    {
+      "id": "iter-consiliare",
+      "title": "Iter consiliare",
+      "description": "Monitora le proposte, gli esiti delle sedute e gli eventuali passaggi di revisione prima dell’approvazione.",
+      "metrics": [
+        {
+          "label": "In istruttoria",
+          "value": "3"
+        },
+        {
+          "label": "Da calendarizzare",
+          "value": "2"
+        },
+        {
+          "label": "Approvati",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Seduta prevista",
+        "Stato",
+        "Esito",
+        "Prossimo passaggio"
+      ],
+      "rows": [
+        [
+          "Occupazione temporanea del suolo",
+          "18/04/2025",
+          "In istruttoria",
+          "Non deliberato",
+          "Revisione del testo"
+        ],
+        [
+          "Concessione di sale civiche",
+          "24/04/2025",
+          "Da calendarizzare",
+          "Non deliberato",
+          "Inserimento in seduta"
+        ],
+        [
+          "Uso condiviso degli spazi verdi",
+          "09/04/2025",
+          "In esame",
+          "Non deliberato",
+          "Parere istruttorio"
+        ],
+        [
+          "Contributi culturali di quartiere",
+          "20/03/2025",
+          "Concluso",
+          "Approvato",
+          "Pubblicazione interna"
+        ],
+        [
+          "Consultazioni civiche locali",
+          "27/03/2025",
+          "Concluso",
+          "Approvato con modifiche",
+          "Recepimento modifiche"
+        ],
+        [
+          "Mercati stagionali",
+          "13/03/2025",
+          "Concluso",
+          "Rinviato",
+          "Nuova revisione"
+        ],
+        [
+          "Gestione delle sale di quartiere",
+          "06/03/2025",
+          "Concluso",
+          "Approvato",
+          "Aggiornamento archivio"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Seduta prevista",
+        "Stato",
+        "Esito",
+        "Prossimo passaggio"
+      ]
+    },
+    {
+      "id": "revisioni-e-attualizzazioni",
+      "title": "Revisioni e attualizzazioni",
+      "description": "Registra le modifiche ai regolamenti e avvia l’aggiornamento di testi storici, anche se acquisiti al di fuori dell’app.",
+      "metrics": [
+        {
+          "label": "Revisioni aperte",
+          "value": "5"
+        },
+        {
+          "label": "Testi storici da verificare",
+          "value": "3"
+        },
+        {
+          "label": "Aggiornamenti completati",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Origine del testo",
+        "Tipo intervento",
+        "Stato",
+        "Ultima verifica"
+      ],
+      "rows": [
+        [
+          "Gestione delle sale di quartiere",
+          "Archivio pregresso",
+          "Attualizzazione",
+          "Da verificare",
+          "10/02/2025"
+        ],
+        [
+          "Mercati e aree espositive",
+          "Creato nell’app",
+          "Modifica",
+          "In revisione",
+          "07/03/2025"
+        ],
+        [
+          "Servizi di consultazione civica",
+          "Archivio pregresso",
+          "Attualizzazione",
+          "In istruttoria",
+          "22/01/2025"
+        ],
+        [
+          "Uso degli spazi civici",
+          "Creato nell’app",
+          "Modifica",
+          "Recepita",
+          "12/02/2025"
+        ],
+        [
+          "Regole per le iniziative di quartiere",
+          "Archivio pregresso",
+          "Attualizzazione",
+          "Bozza",
+          "05/03/2025"
+        ],
+        [
+          "Concessione di contributi culturali",
+          "Creato nell’app",
+          "Modifica",
+          "Approvata",
+          "21/11/2024"
+        ],
+        [
+          "Occupazione temporanea del suolo",
+          "Creato nell’app",
+          "Modifica",
+          "In revisione",
+          "04/03/2025"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Origine del testo",
+        "Tipo intervento",
+        "Stato",
+        "Ultima verifica"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  }
+}
